@@ -1,0 +1,226 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0d0d0d;
+  color: #f4f4f0;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+}
+
+/* Header Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 3rem;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+
+.nav-links a {
+  color: #f4f4f0;
+  text-decoration: none;
+  margin-left: 2rem;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.8)), 
+              url('../self web/professional-lighting-equipment-movie-set-with-smoke-air.jpg') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 4rem 3rem;
+}
+
+.hero-title {
+  font-size: clamp(3.5rem, 8vw, 8rem);
+  line-height: 0.95;
+  margin-bottom: 2rem;
+}
+
+.hero-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  max-width: 100%;
+}
+
+.hero-footer p {
+  max-width: 450px;
+  font-size: 1.1rem;
+  color: #cccccc;
+}
+
+/* Button Styling */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  background: transparent;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #ffffff;
+  color: #0d0d0d;
+}
+
+/* Marquee Animation */
+.marquee-container {
+  overflow: hidden;
+  background-color: #f4f4f0;
+  color: #0d0d0d;
+  padding: 0.8rem 0;
+  white-space: nowrap;
+}
+
+.marquee-track {
+  display: inline-block;
+  animation: marquee 15s linear infinite;
+}
+
+.marquee-track span {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-right: 3rem;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Standard Section Layout */
+.section {
+  padding: 6rem 3rem;
+  border-bottom: 1px solid #222222;
+}
+
+.section-label {
+  display: block;
+  font-size: 0.85rem;
+  color: #888888;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+.about-section h2 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 500;
+  max-width: 1000px;
+  line-height: 1.3;
+}
+
+/* Services Grid */
+.services-grid, .team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.service-card h3, .team-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.service-subtitle, .team-card .role {
+  color: #888888;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.contact-info {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+/* Contact Form */
+.contact-section {
+  max-width: 800px;
+}
+
+.contact-form {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+  color: #ccc;
+}
+
+.form-group input, .form-group textarea {
+  background: transparent;
+  border: 1px solid #444;
+  padding: 0.8rem;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+  outline: none;
+  border-color: #ffffff;
+}
+
+.submit-btn {
+  align-self: flex-start;
+  margin-top: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+  .form-row {
+    flex-direction: column;
+  }
+  .navbar, .hero, .section {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
